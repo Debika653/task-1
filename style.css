@@ -1,0 +1,12 @@
+#myButton {
+    background-color: #1d701f;
+    color: white;
+    height: 35px;
+    width: 150px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+#myPara {
+    font-size: 20px;
+    color: #030e03;
+}
